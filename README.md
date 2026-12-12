@@ -1,3 +1,5 @@
+This project is archived. Its features (CV generation, cover letters, application package) now live in Bewerbungshelfer: https://bewerbungshelfer-six.vercel.app/ (repo: https://github.com/Musn0o/Bewerbungshelfer).
+
 # LebenslaufPro
 
 **Streamlit app for building German application documents (CV + cover letter)** from structured data, rendered with Typst and merged into a single PDF.
